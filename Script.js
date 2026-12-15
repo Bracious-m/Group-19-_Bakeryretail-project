@@ -1,5 +1,5 @@
 
-/* ---------- Pictures (drawn here so no image files are needed) ---------- */
+/* ---------- Pictures (drawn as SVG so no image files are needed) ---------- */
 
 const ART = {
     p1: ['🎂', 'Chocolate cake', '#f6d5dc'],
@@ -22,7 +22,7 @@ document.querySelectorAll('img[data-art]').forEach(img => {
 });
 
 
-// ---------- Mobile menu ----------
+/* ---------- Mobile menu ---------- */
 
 const menuBtn = document.getElementById('menu-btn');
 
@@ -33,7 +33,7 @@ if (menuBtn) {
 }
 
 
-// ---------- Footer year ----------
+/* ---------- Footer year ---------- */
 
 const yr = document.getElementById('year');
 
@@ -42,7 +42,7 @@ if (yr) {
 }
 
 
-// ---------- Image slider ----------
+/* ---------- Image slider ---------- */
 
 const slides = document.querySelectorAll('.slide');
 
@@ -67,7 +67,7 @@ if (slides.length) {
 }
 
 
-// ---------- Cake order builder (live price) ----------
+/* ---------- Cake order builder (live price) ---------- */
 
 const size = document.getElementById('size');
 
@@ -101,7 +101,7 @@ if (size) {
 }
 
 
-// ---------- Form validation ----------
+/* ---------- Form validation ---------- */
 
 function validateForm(form) {
     let ok = true;
@@ -117,22 +117,18 @@ function validateForm(form) {
         if (!v) {
             msg = 'This field is required.';
         }
-
         else if (field.type === 'email' &&
             !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
             msg = 'Enter a valid email address.';
         }
-
         else if (field.type === 'tel' &&
             !/^[0-9+\s-]{7,15}$/.test(v)) {
             msg = 'Enter a valid phone number.';
         }
-
         else if (field.type === 'date' &&
             new Date(v).getTime() < today) {
             msg = 'Choose today or a future date.';
         }
-
         else if (field.tagName === 'TEXTAREA' && v.length < 10) {
             msg = 'Message must be at least 10 characters.';
         }
@@ -148,7 +144,7 @@ function validateForm(form) {
 }
 
 
-// ---------- Form setup ----------
+/* ---------- Form setup ---------- */
 
 function setupForm(formId, successId, makeMessage) {
     const form = document.getElementById(formId);
@@ -170,14 +166,12 @@ function setupForm(formId, successId, makeMessage) {
                 window.getOrderTotal();
             }
         }
-
         else {
             box.hidden = true;
         }
     });
 
     // Clear a field's error as the user types
-
     form.addEventListener('input', e => {
         const err = e.target.parentElement.querySelector('.error');
 
@@ -189,14 +183,14 @@ function setupForm(formId, successId, makeMessage) {
 }
 
 
-// ---------- Order form ----------
+/* ---------- Order form ---------- */
 
 setupForm('order-form', 'order-success', f =>
     `Thanks ${f.name.value}! Your cake order (${document.getElementById('total').textContent}) is received. We will email ${f.email.value} to confirm.`
 );
 
 
-// ---------- Contact form ----------
+/* ---------- Contact form ---------- */
 
 setupForm('contact-form', 'contact-success', f =>
     `Thanks ${f.name.value}, your message has been sent. We will reply soon.`
