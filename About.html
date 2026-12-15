@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order a Cake | Sweet Crumb Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Sweet Crumb Bakery</a>
+  <button id="menu-btn" aria-label="Toggle menu">&#9776;</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="products.html">Products</a><a href="order.html" class="active">Order a Cake</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<h1>Custom cake order</h1>
+<section class="order-layout">
+  <form id="order-form" class="form" novalidate>
+    <h2>Build your cake</h2>
+    <label>Size
+      <select id="size" name="size" required>
+        <option value="20">Small (6 in) &ndash; $20</option>
+        <option value="30" selected>Medium (8 in) &ndash; $30</option>
+        <option value="45">Large (10 in) &ndash; $45</option>
+      </select><span class="error"></span></label>
+    <label>Flavour
+      <select id="flavour" name="flavour" required>
+        <option value="0">Vanilla (+$0)</option>
+        <option value="3">Chocolate (+$3)</option>
+        <option value="4">Lemon (+$4)</option>
+        <option value="5">Red velvet (+$5)</option>
+      </select><span class="error"></span></label>
+    <label>Layers
+      <select id="layers" name="layers" required>
+        <option value="0">1 layer (+$0)</option>
+        <option value="12">2 layers (+$12)</option>
+        <option value="24">3 layers (+$24)</option>
+      </select><span class="error"></span></label>
+    <h2>Your details</h2>
+    <label>Full name<input type="text" name="name" required><span class="error"></span></label>
+    <label>Email<input type="email" name="email" required><span class="error"></span></label>
+    <label>Phone<input type="tel" name="phone" required><span class="error"></span></label>
+    <label>Pickup date<input type="date" name="date" required><span class="error"></span></label>
+    <label>Message on cake (optional)<input type="text" name="message" maxlength="40"></label>
+    <button class="btn" type="submit">Place order</button>
+    <p class="success" id="order-success" hidden></p>
+  </form>
+  <aside class="summary">
+    <h2>Order summary</h2>
+    <ul>
+      <li>Size: <span id="s-size"></span></li>
+      <li>Flavour: <span id="s-flavour"></span></li>
+      <li>Layers: <span id="s-layers"></span></li>
+    </ul>
+    <p class="total">Total: <strong id="total">$0</strong></p>
+  </aside>
+</section>
+</main>
+<footer><p>&copy; <span id="year">2026</span> Sweet Crumb Bakery &middot; Open daily 7am &ndash; 7pm</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
