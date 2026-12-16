@@ -1,153 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Sweet Crumb Bakery</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Sweet Crumb Bakery</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
+  <header>
     <a class="logo" href="index.html">Sweet Crumb Bakery</a>
-
     <button
-        id="menu-btn"
-        type="button"
-        aria-label="Toggle menu"
-        aria-controls="nav"
-        aria-expanded="false">
-        &#9776;
-    </button>
-
+      id="menu-btn"
+      type="button"
+      aria-label="Toggle menu"
+      aria-controls="nav"
+      aria-expanded="false"
+    >&#9776;</button>
     <nav id="nav" aria-label="Main navigation">
-        <a href="index.html" class="active" aria-current="page">Home</a>
-        <a href="products.html">Products</a>
-        <a href="Order.html">Order a Cake</a>
-        <a href="About.html">About</a>
-        <a href="Contact.html">Contact</a>
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active" aria-current="page">Products</a>
+      <a href="Order.html">Order a Cake</a>
+      <a href="About.html">About</a>
+      <a href="Contact.html">Contact</a>
     </nav>
-</header>
+  </header>
 
-<main class="home-page">
+  <main>
+    <h1>Our products</h1>
 
-    <!-- HERO SECTION -->
-    <section class="home-hero">
-        <div class="hero-content">
-            <span class="hero-tag">WELCOME TO SWEET CRUMB</span>
-            <h1>Freshly Baked.<br>Lovingly Made.</h1>
-            <p>
-                Discover the joy of freshly baked bread, delicious pastries
-                and beautiful custom cakes. Every bite is made with love
-                and the finest ingredients.
-            </p>
-            <div class="hero-buttons">
-                <a href="products.html" class="home-btn primary-btn">Explore Our Products</a>
-                <a href="Order.html" class="home-btn secondary-btn">Order a Cake</a>
-            </div>
-        </div>
-
-        <div class="hero-decoration">
-            <div class="hero-image">
-                <img
-                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
-                    alt="Beautiful freshly decorated celebration cake">
-            </div>
-            <div class="hero-note">
-                <span>Made with love</span>
-                <strong>Fresh every day!</strong>
-            </div>
-        </div>
+    <section>
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate cake" loading="lazy">
+          <figcaption>Chocolate cake</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Croissant" loading="lazy">
+          <figcaption>Croissant</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=600&q=80" alt="Sourdough loaf" loading="lazy">
+          <figcaption>Sourdough loaf</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=600&q=80" alt="Cupcakes" loading="lazy">
+          <figcaption>Cupcakes</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80" alt="Donuts" loading="lazy">
+          <figcaption>Donuts</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=80" alt="Cookies" loading="lazy">
+          <figcaption>Cookies</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- INTRODUCTION -->
-    <section class="home-intro">
-        <span class="section-tag">A LITTLE ABOUT US</span>
-        <h2>Happiness Is Homemade</h2>
-        <p>
-            At Sweet Crumb Bakery, we believe that good food brings people
-            together. From morning breakfast treats to special celebration
-            cakes, we make every occasion sweeter.
-        </p>
+    <section>
+      <h2>Price List</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Description</th>
+              <th scope="col">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Chocolate cake slice</td>
+              <td>Dark chocolate ganache</td>
+              <td>$4.50</td>
+            </tr>
+            <tr>
+              <td>Butter croissant</td>
+              <td>Baked fresh daily</td>
+              <td>$3.00</td>
+            </tr>
+            <tr>
+              <td>Sourdough loaf</td>
+              <td>48-hour fermented</td>
+              <td>$7.00</td>
+            </tr>
+            <tr>
+              <td>Cupcakes (box of 6)</td>
+              <td>Assorted flavours</td>
+              <td>$12.00</td>
+            </tr>
+            <tr>
+              <td>Donut</td>
+              <td>Glazed or filled</td>
+              <td>$2.50</td>
+            </tr>
+            <tr>
+              <td>Cookies (box of 8)</td>
+              <td>Choc chip or oat</td>
+              <td>$9.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
+  </main>
 
-    <!-- TODAY'S FAVOURITES -->
-    <section class="home-favourites">
-        <div class="home-section-heading">
-            <div>
-                <span class="section-tag">FRESH FROM OUR OVEN</span>
-                <h2>Our Daily Favourites</h2>
-            </div>
-            <a href="products.html" class="view-link">View All Products &rarr;</a>
-        </div>
+  <footer>
+    <p>&copy; <span id="year">2026</span> Sweet Crumb Bakery &middot; Open daily 7am &ndash; 7pm</p>
+  </footer>
 
-        <div class="slider home-slider" id="slider">
-            <img class="slide active"
-                 src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
-                 alt="Chocolate cake with rich ganache">
-            <img class="slide"
-                 src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
-                 alt="Golden butter croissant">
-            <img class="slide"
-                 src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=800&q=80"
-                 alt="Freshly baked sourdough bread">
-            <img class="slide"
-                 src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80"
-                 alt="Beautifully decorated cupcakes">
-
-            <button class="nav-btn prev" id="prev" type="button" aria-label="Previous slide">&#10094;</button>
-            <button class="nav-btn next" id="next" type="button" aria-label="Next slide">&#10095;</button>
-        </div>
-    </section>
-
-    <!-- PRODUCT CATEGORIES -->
-    <section class="home-categories">
-        <div class="home-intro">
-            <span class="section-tag">WHAT WE OFFER</span>
-            <h2>Something Sweet for Everyone</h2>
-            <p>Explore our freshly prepared bakery selections.</p>
-        </div>
-
-        <div class="home-cards">
-            <article class="home-card">
-                <div class="category-icon">&#127838;</div>
-                <h3>Fresh Bread</h3>
-                <p>Enjoy delicious sourdough, soft rolls and freshly baked loaves every morning.</p>
-                <a href="products.html">Explore Bread &rarr;</a>
-            </article>
-
-            <article class="home-card">
-                <div class="category-icon">&#129360;</div>
-                <h3>Pastries & Treats</h3>
-                <p>Treat yourself to buttery croissants, delicious doughnuts and homemade cookies.</p>
-                <a href="products.html">Explore Pastries &rarr;</a>
-            </article>
-
-            <article class="home-card">
-                <div class="category-icon">&#127874;</div>
-                <h3>Custom Cakes</h3>
-                <p>Make your celebrations special with a cake designed around your favourite flavours.</p>
-                <a href="Order.html">Build Your Cake &rarr;</a>
-            </article>
-        </div>
-    </section>
-
-    <!-- CALL TO ACTION -->
-    <section class="home-cta">
-        <h2>Make Every Celebration Sweeter!</h2>
-        <p>Have a birthday, wedding or special event coming up? Let us create something delicious for you.</p>
-        <a href="Order.html" class="home-btn primary-btn">Create Your Custom Cake</a>
-    </section>
-
-</main>
-
-<footer>
-    <p>
-        &copy; <span id="year">2026</span>
-        Sweet Crumb Bakery &middot; Open daily 7am &ndash; 7pm
-    </p>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
